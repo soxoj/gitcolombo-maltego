@@ -1,0 +1,2 @@
+maltego_trx
+gitcolombo>=0.3.0
